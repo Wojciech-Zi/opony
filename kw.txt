@@ -1,0 +1,9 @@
+kw1.
+SELECT * FROM opony ORDER BY cena ASC LIMIT 10;
+kw2.
+SELECT producent, model, sezon, cena FROM opony WHERE nr_kat = 1;
+kw3.
+SELECT zamowienie.id_zam, zamowienie.ilosc, opony.model, opony.cena FROM zamowienie 
+JOIN opony on opony.nr_kat = zamowienie.nr_kat ORDER BY rand limit 1;
+kw4.
+UPDATE `opony` SET cena=cena*0.75 WHERE sezon like 'letnia';

@@ -1,0 +1,51 @@
+*{
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+padding: 0;
+margin: 0;
+}
+aside{
+float: left;
+background-color: #c5cae9;
+width: 40%;
+height: 600px;
+overflow: auto;
+}
+section{
+float: right;
+width: 60%;
+height: 300px;
+}
+#uno{
+background-color: #9fa8da;
+}
+#dos{
+background-color: #7986cb;
+}
+footer{
+background-color: #283593;
+color: white;
+padding: 20px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.opona{
+background-color: #9fa8da;
+margin: 40px;
+border: dotted 2px #283593;
+border-radius: 30px;
+}
+img{
+float: left;
+padding: 20px;
+}
+h2{
+text-align: center;
+margin: 0px;
+padding: 15px;
+}
+h3{
+background-color: #7986cb;
+color: white;
+font-size: 140%;
+}
